@@ -104,27 +104,27 @@ interactions:
       string: "<!doctype html><html class=\"not-ready lg:text-base\" style=--bg:#f8f5d7
         lang=en-us dir=ltr><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible
         content=\"IE=edge\"><meta name=viewport content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"><title>Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)</title>\n<meta name=theme-color><meta name=description
-        content=\"A personal blog\"><meta name=author content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link
+        (\u7801\u7801\u5187\u7A7A)</title>\n<meta name=theme-color><meta name=description
+        content=\"A personal blog\"><meta name=author content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link
         rel=\"preload stylesheet\" as=style href=https://wsgggws.github.io/main.min.css><link
         rel=preload as=image href=https://wsgggws.github.io/theme.svg><link rel=preload
         as=image href=https://wsgggws.github.io/rss.svg><link rel=stylesheet href=/katex.min.css><script
         defer src=/katex.min.js></script><script defer src=/auto-render.min.js></script><script>document.addEventListener(\"DOMContentLoaded\",()=>renderMathInElement(document.body,{delimiters:[{left:\"$$\",right:\"$$\",display:!0},{left:\"$\",right:\"$\",display:!1}],throwOnError:!1}))</script><link
         rel=icon href=https://wsgggws.github.io/images/website/Navy.ico><link rel=apple-touch-icon
         href=https://wsgggws.github.io/apple-touch-icon.png><meta name=generator content=\"Hugo
-        0.128.0\"><meta itemprop=name content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><meta
+        0.128.0\"><meta itemprop=name content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><meta
         itemprop=dateModified content=\"2025-04-07T11:30:03+00:00\"><meta property=\"og:url\"
         content=\"https://wsgggws.github.io/\"><meta property=\"og:site_name\" content=\"Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)\"><meta property=\"og:title\" content=\"Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)\"><meta property=\"og:locale\" content=\"en_us\"><meta
+        (\u7801\u7801\u5187\u7A7A)\"><meta property=\"og:title\" content=\"Blogs
+        (\u7801\u7801\u5187\u7A7A)\"><meta property=\"og:locale\" content=\"en_us\"><meta
         property=\"og:type\" content=\"website\"><meta name=twitter:card content=\"summary\"><meta
-        name=twitter:title content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link
+        name=twitter:title content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link
         rel=alternate type=application/rss+xml href=https://wsgggws.github.io/index.xml
-        title=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link rel=canonical href=https://wsgggws.github.io/></head><body
+        title=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link rel=canonical href=https://wsgggws.github.io/></head><body
         class=\"text-black duration-200 ease-out dark:text-white\"><header class=\"mx-auto
         flex h-[4.5rem] max-w-[--w] px-8 lg:justify-center\"><div class=\"relative
         z-50 ltr:mr-auto rtl:ml-auto flex items-center\"><a class=\"-translate-y-[1px]
-        text-2xl font-medium\" href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u8981\u6D17\u624B)</a><div
+        text-2xl font-medium\" href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u5187\u7A7A)</a><div
         class=\"btn-dark text-[0] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer
         [background:url(./theme.svg)_left_center/cover_no-repeat] dark:invert dark:[background-position:right]\"
         role=button aria-label=Dark></div></div><div class=\"btn-menu relative z-50
@@ -180,7 +180,7 @@ interactions:
         class=\"mt-14 flex\"><a class=\"btn ml-auto\" href=/page/2/>Next Page \u2192</a></nav></main><footer
         class=\"mx-auto flex h-[4.5rem] max-w-[--w] items-center px-8 text-xs uppercase
         tracking-wider opacity-60\"><div class=mr-auto>&copy; 2025\n<a class=link
-        href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u8981\u6D17\u624B)</a></div><a
+        href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u5187\u7A7A)</a></div><a
         class=\"link mx-6\" href=https://gohugo.io/ rel=noopener target=_blank>powered
         by hugo\uFE0F\uFE0F</a>\uFE0F\n<a class=link href=https://github.com/nanxiaobei/hugo-paper
         rel=noopener target=_blank>hugo-paper</a></footer></body></html>"
@@ -503,27 +503,27 @@ interactions:
       string: "<!doctype html><html class=\"not-ready lg:text-base\" style=--bg:#f8f5d7
         lang=en-us dir=ltr><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible
         content=\"IE=edge\"><meta name=viewport content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"><title>Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)</title>\n<meta name=theme-color><meta name=description
-        content=\"A personal blog\"><meta name=author content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link
+        (\u7801\u7801\u5187\u7A7A)</title>\n<meta name=theme-color><meta name=description
+        content=\"A personal blog\"><meta name=author content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link
         rel=\"preload stylesheet\" as=style href=https://wsgggws.github.io/main.min.css><link
         rel=preload as=image href=https://wsgggws.github.io/theme.svg><link rel=preload
         as=image href=https://wsgggws.github.io/rss.svg><link rel=stylesheet href=/katex.min.css><script
         defer src=/katex.min.js></script><script defer src=/auto-render.min.js></script><script>document.addEventListener(\"DOMContentLoaded\",()=>renderMathInElement(document.body,{delimiters:[{left:\"$$\",right:\"$$\",display:!0},{left:\"$\",right:\"$\",display:!1}],throwOnError:!1}))</script><link
         rel=icon href=https://wsgggws.github.io/images/website/Navy.ico><link rel=apple-touch-icon
         href=https://wsgggws.github.io/apple-touch-icon.png><meta name=generator content=\"Hugo
-        0.128.0\"><meta itemprop=name content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><meta
+        0.128.0\"><meta itemprop=name content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><meta
         itemprop=dateModified content=\"2025-04-07T11:30:03+00:00\"><meta property=\"og:url\"
         content=\"https://wsgggws.github.io/\"><meta property=\"og:site_name\" content=\"Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)\"><meta property=\"og:title\" content=\"Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)\"><meta property=\"og:locale\" content=\"en_us\"><meta
+        (\u7801\u7801\u5187\u7A7A)\"><meta property=\"og:title\" content=\"Blogs
+        (\u7801\u7801\u5187\u7A7A)\"><meta property=\"og:locale\" content=\"en_us\"><meta
         property=\"og:type\" content=\"website\"><meta name=twitter:card content=\"summary\"><meta
-        name=twitter:title content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link
+        name=twitter:title content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link
         rel=alternate type=application/rss+xml href=https://wsgggws.github.io/index.xml
-        title=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link rel=canonical href=https://wsgggws.github.io/></head><body
+        title=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link rel=canonical href=https://wsgggws.github.io/></head><body
         class=\"text-black duration-200 ease-out dark:text-white\"><header class=\"mx-auto
         flex h-[4.5rem] max-w-[--w] px-8 lg:justify-center\"><div class=\"relative
         z-50 ltr:mr-auto rtl:ml-auto flex items-center\"><a class=\"-translate-y-[1px]
-        text-2xl font-medium\" href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u8981\u6D17\u624B)</a><div
+        text-2xl font-medium\" href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u5187\u7A7A)</a><div
         class=\"btn-dark text-[0] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer
         [background:url(./theme.svg)_left_center/cover_no-repeat] dark:invert dark:[background-position:right]\"
         role=button aria-label=Dark></div></div><div class=\"btn-menu relative z-50
@@ -579,7 +579,7 @@ interactions:
         class=\"mt-14 flex\"><a class=\"btn ml-auto\" href=/page/2/>Next Page \u2192</a></nav></main><footer
         class=\"mx-auto flex h-[4.5rem] max-w-[--w] items-center px-8 text-xs uppercase
         tracking-wider opacity-60\"><div class=mr-auto>&copy; 2025\n<a class=link
-        href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u8981\u6D17\u624B)</a></div><a
+        href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u5187\u7A7A)</a></div><a
         class=\"link mx-6\" href=https://gohugo.io/ rel=noopener target=_blank>powered
         by hugo\uFE0F\uFE0F</a>\uFE0F\n<a class=link href=https://github.com/nanxiaobei/hugo-paper
         rel=noopener target=_blank>hugo-paper</a></footer></body></html>"
@@ -772,27 +772,27 @@ interactions:
       string: "<!doctype html><html class=\"not-ready lg:text-base\" style=--bg:#f8f5d7
         lang=en-us dir=ltr><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible
         content=\"IE=edge\"><meta name=viewport content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"><title>Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)</title>\n<meta name=theme-color><meta name=description
-        content=\"A personal blog\"><meta name=author content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link
+        (\u7801\u7801\u5187\u7A7A)</title>\n<meta name=theme-color><meta name=description
+        content=\"A personal blog\"><meta name=author content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link
         rel=\"preload stylesheet\" as=style href=https://wsgggws.github.io/main.min.css><link
         rel=preload as=image href=https://wsgggws.github.io/theme.svg><link rel=preload
         as=image href=https://wsgggws.github.io/rss.svg><link rel=stylesheet href=/katex.min.css><script
         defer src=/katex.min.js></script><script defer src=/auto-render.min.js></script><script>document.addEventListener(\"DOMContentLoaded\",()=>renderMathInElement(document.body,{delimiters:[{left:\"$$\",right:\"$$\",display:!0},{left:\"$\",right:\"$\",display:!1}],throwOnError:!1}))</script><link
         rel=icon href=https://wsgggws.github.io/images/website/Navy.ico><link rel=apple-touch-icon
         href=https://wsgggws.github.io/apple-touch-icon.png><meta name=generator content=\"Hugo
-        0.128.0\"><meta itemprop=name content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><meta
+        0.128.0\"><meta itemprop=name content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><meta
         itemprop=dateModified content=\"2025-04-07T11:30:03+00:00\"><meta property=\"og:url\"
         content=\"https://wsgggws.github.io/\"><meta property=\"og:site_name\" content=\"Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)\"><meta property=\"og:title\" content=\"Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)\"><meta property=\"og:locale\" content=\"en_us\"><meta
+        (\u7801\u7801\u5187\u7A7A)\"><meta property=\"og:title\" content=\"Blogs
+        (\u7801\u7801\u5187\u7A7A)\"><meta property=\"og:locale\" content=\"en_us\"><meta
         property=\"og:type\" content=\"website\"><meta name=twitter:card content=\"summary\"><meta
-        name=twitter:title content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link
+        name=twitter:title content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link
         rel=alternate type=application/rss+xml href=https://wsgggws.github.io/index.xml
-        title=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link rel=canonical href=https://wsgggws.github.io/></head><body
+        title=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link rel=canonical href=https://wsgggws.github.io/></head><body
         class=\"text-black duration-200 ease-out dark:text-white\"><header class=\"mx-auto
         flex h-[4.5rem] max-w-[--w] px-8 lg:justify-center\"><div class=\"relative
         z-50 ltr:mr-auto rtl:ml-auto flex items-center\"><a class=\"-translate-y-[1px]
-        text-2xl font-medium\" href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u8981\u6D17\u624B)</a><div
+        text-2xl font-medium\" href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u5187\u7A7A)</a><div
         class=\"btn-dark text-[0] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer
         [background:url(./theme.svg)_left_center/cover_no-repeat] dark:invert dark:[background-position:right]\"
         role=button aria-label=Dark></div></div><div class=\"btn-menu relative z-50
@@ -848,7 +848,7 @@ interactions:
         class=\"mt-14 flex\"><a class=\"btn ml-auto\" href=/page/2/>Next Page \u2192</a></nav></main><footer
         class=\"mx-auto flex h-[4.5rem] max-w-[--w] items-center px-8 text-xs uppercase
         tracking-wider opacity-60\"><div class=mr-auto>&copy; 2025\n<a class=link
-        href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u8981\u6D17\u624B)</a></div><a
+        href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u5187\u7A7A)</a></div><a
         class=\"link mx-6\" href=https://gohugo.io/ rel=noopener target=_blank>powered
         by hugo\uFE0F\uFE0F</a>\uFE0F\n<a class=link href=https://github.com/nanxiaobei/hugo-paper
         rel=noopener target=_blank>hugo-paper</a></footer></body></html>"
@@ -1169,27 +1169,27 @@ interactions:
       string: "<!doctype html><html class=\"not-ready lg:text-base\" style=--bg:#f8f5d7
         lang=en-us dir=ltr><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible
         content=\"IE=edge\"><meta name=viewport content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"><title>Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)</title>\n<meta name=theme-color><meta name=description
-        content=\"A personal blog\"><meta name=author content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link
+        (\u7801\u7801\u5187\u7A7A)</title>\n<meta name=theme-color><meta name=description
+        content=\"A personal blog\"><meta name=author content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link
         rel=\"preload stylesheet\" as=style href=https://wsgggws.github.io/main.min.css><link
         rel=preload as=image href=https://wsgggws.github.io/theme.svg><link rel=preload
         as=image href=https://wsgggws.github.io/rss.svg><link rel=stylesheet href=/katex.min.css><script
         defer src=/katex.min.js></script><script defer src=/auto-render.min.js></script><script>document.addEventListener(\"DOMContentLoaded\",()=>renderMathInElement(document.body,{delimiters:[{left:\"$$\",right:\"$$\",display:!0},{left:\"$\",right:\"$\",display:!1}],throwOnError:!1}))</script><link
         rel=icon href=https://wsgggws.github.io/images/website/Navy.ico><link rel=apple-touch-icon
         href=https://wsgggws.github.io/apple-touch-icon.png><meta name=generator content=\"Hugo
-        0.128.0\"><meta itemprop=name content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><meta
+        0.128.0\"><meta itemprop=name content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><meta
         itemprop=dateModified content=\"2025-04-07T11:30:03+00:00\"><meta property=\"og:url\"
         content=\"https://wsgggws.github.io/\"><meta property=\"og:site_name\" content=\"Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)\"><meta property=\"og:title\" content=\"Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)\"><meta property=\"og:locale\" content=\"en_us\"><meta
+        (\u7801\u7801\u5187\u7A7A)\"><meta property=\"og:title\" content=\"Blogs
+        (\u7801\u7801\u5187\u7A7A)\"><meta property=\"og:locale\" content=\"en_us\"><meta
         property=\"og:type\" content=\"website\"><meta name=twitter:card content=\"summary\"><meta
-        name=twitter:title content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link
+        name=twitter:title content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link
         rel=alternate type=application/rss+xml href=https://wsgggws.github.io/index.xml
-        title=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link rel=canonical href=https://wsgggws.github.io/></head><body
+        title=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link rel=canonical href=https://wsgggws.github.io/></head><body
         class=\"text-black duration-200 ease-out dark:text-white\"><header class=\"mx-auto
         flex h-[4.5rem] max-w-[--w] px-8 lg:justify-center\"><div class=\"relative
         z-50 ltr:mr-auto rtl:ml-auto flex items-center\"><a class=\"-translate-y-[1px]
-        text-2xl font-medium\" href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u8981\u6D17\u624B)</a><div
+        text-2xl font-medium\" href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u5187\u7A7A)</a><div
         class=\"btn-dark text-[0] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer
         [background:url(./theme.svg)_left_center/cover_no-repeat] dark:invert dark:[background-position:right]\"
         role=button aria-label=Dark></div></div><div class=\"btn-menu relative z-50
@@ -1245,7 +1245,7 @@ interactions:
         class=\"mt-14 flex\"><a class=\"btn ml-auto\" href=/page/2/>Next Page \u2192</a></nav></main><footer
         class=\"mx-auto flex h-[4.5rem] max-w-[--w] items-center px-8 text-xs uppercase
         tracking-wider opacity-60\"><div class=mr-auto>&copy; 2025\n<a class=link
-        href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u8981\u6D17\u624B)</a></div><a
+        href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u5187\u7A7A)</a></div><a
         class=\"link mx-6\" href=https://gohugo.io/ rel=noopener target=_blank>powered
         by hugo\uFE0F\uFE0F</a>\uFE0F\n<a class=link href=https://github.com/nanxiaobei/hugo-paper
         rel=noopener target=_blank>hugo-paper</a></footer></body></html>"
@@ -1566,27 +1566,27 @@ interactions:
       string: "<!doctype html><html class=\"not-ready lg:text-base\" style=--bg:#f8f5d7
         lang=en-us dir=ltr><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible
         content=\"IE=edge\"><meta name=viewport content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"><title>Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)</title>\n<meta name=theme-color><meta name=description
-        content=\"A personal blog\"><meta name=author content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link
+        (\u7801\u7801\u5187\u7A7A)</title>\n<meta name=theme-color><meta name=description
+        content=\"A personal blog\"><meta name=author content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link
         rel=\"preload stylesheet\" as=style href=https://wsgggws.github.io/main.min.css><link
         rel=preload as=image href=https://wsgggws.github.io/theme.svg><link rel=preload
         as=image href=https://wsgggws.github.io/rss.svg><link rel=stylesheet href=/katex.min.css><script
         defer src=/katex.min.js></script><script defer src=/auto-render.min.js></script><script>document.addEventListener(\"DOMContentLoaded\",()=>renderMathInElement(document.body,{delimiters:[{left:\"$$\",right:\"$$\",display:!0},{left:\"$\",right:\"$\",display:!1}],throwOnError:!1}))</script><link
         rel=icon href=https://wsgggws.github.io/images/website/Navy.ico><link rel=apple-touch-icon
         href=https://wsgggws.github.io/apple-touch-icon.png><meta name=generator content=\"Hugo
-        0.128.0\"><meta itemprop=name content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><meta
+        0.128.0\"><meta itemprop=name content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><meta
         itemprop=dateModified content=\"2025-04-07T11:30:03+00:00\"><meta property=\"og:url\"
         content=\"https://wsgggws.github.io/\"><meta property=\"og:site_name\" content=\"Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)\"><meta property=\"og:title\" content=\"Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)\"><meta property=\"og:locale\" content=\"en_us\"><meta
+        (\u7801\u7801\u5187\u7A7A)\"><meta property=\"og:title\" content=\"Blogs
+        (\u7801\u7801\u5187\u7A7A)\"><meta property=\"og:locale\" content=\"en_us\"><meta
         property=\"og:type\" content=\"website\"><meta name=twitter:card content=\"summary\"><meta
-        name=twitter:title content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link
+        name=twitter:title content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link
         rel=alternate type=application/rss+xml href=https://wsgggws.github.io/index.xml
-        title=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link rel=canonical href=https://wsgggws.github.io/></head><body
+        title=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link rel=canonical href=https://wsgggws.github.io/></head><body
         class=\"text-black duration-200 ease-out dark:text-white\"><header class=\"mx-auto
         flex h-[4.5rem] max-w-[--w] px-8 lg:justify-center\"><div class=\"relative
         z-50 ltr:mr-auto rtl:ml-auto flex items-center\"><a class=\"-translate-y-[1px]
-        text-2xl font-medium\" href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u8981\u6D17\u624B)</a><div
+        text-2xl font-medium\" href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u5187\u7A7A)</a><div
         class=\"btn-dark text-[0] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer
         [background:url(./theme.svg)_left_center/cover_no-repeat] dark:invert dark:[background-position:right]\"
         role=button aria-label=Dark></div></div><div class=\"btn-menu relative z-50
@@ -1642,7 +1642,7 @@ interactions:
         class=\"mt-14 flex\"><a class=\"btn ml-auto\" href=/page/2/>Next Page \u2192</a></nav></main><footer
         class=\"mx-auto flex h-[4.5rem] max-w-[--w] items-center px-8 text-xs uppercase
         tracking-wider opacity-60\"><div class=mr-auto>&copy; 2025\n<a class=link
-        href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u8981\u6D17\u624B)</a></div><a
+        href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u5187\u7A7A)</a></div><a
         class=\"link mx-6\" href=https://gohugo.io/ rel=noopener target=_blank>powered
         by hugo\uFE0F\uFE0F</a>\uFE0F\n<a class=link href=https://github.com/nanxiaobei/hugo-paper
         rel=noopener target=_blank>hugo-paper</a></footer></body></html>"
@@ -1835,27 +1835,27 @@ interactions:
       string: "<!doctype html><html class=\"not-ready lg:text-base\" style=--bg:#f8f5d7
         lang=en-us dir=ltr><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible
         content=\"IE=edge\"><meta name=viewport content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"><title>Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)</title>\n<meta name=theme-color><meta name=description
-        content=\"A personal blog\"><meta name=author content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link
+        (\u7801\u7801\u5187\u7A7A)</title>\n<meta name=theme-color><meta name=description
+        content=\"A personal blog\"><meta name=author content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link
         rel=\"preload stylesheet\" as=style href=https://wsgggws.github.io/main.min.css><link
         rel=preload as=image href=https://wsgggws.github.io/theme.svg><link rel=preload
         as=image href=https://wsgggws.github.io/rss.svg><link rel=stylesheet href=/katex.min.css><script
         defer src=/katex.min.js></script><script defer src=/auto-render.min.js></script><script>document.addEventListener(\"DOMContentLoaded\",()=>renderMathInElement(document.body,{delimiters:[{left:\"$$\",right:\"$$\",display:!0},{left:\"$\",right:\"$\",display:!1}],throwOnError:!1}))</script><link
         rel=icon href=https://wsgggws.github.io/images/website/Navy.ico><link rel=apple-touch-icon
         href=https://wsgggws.github.io/apple-touch-icon.png><meta name=generator content=\"Hugo
-        0.128.0\"><meta itemprop=name content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><meta
+        0.128.0\"><meta itemprop=name content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><meta
         itemprop=dateModified content=\"2025-04-07T11:30:03+00:00\"><meta property=\"og:url\"
         content=\"https://wsgggws.github.io/\"><meta property=\"og:site_name\" content=\"Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)\"><meta property=\"og:title\" content=\"Blogs
-        (\u7801\u7801\u8981\u6D17\u624B)\"><meta property=\"og:locale\" content=\"en_us\"><meta
+        (\u7801\u7801\u5187\u7A7A)\"><meta property=\"og:title\" content=\"Blogs
+        (\u7801\u7801\u5187\u7A7A)\"><meta property=\"og:locale\" content=\"en_us\"><meta
         property=\"og:type\" content=\"website\"><meta name=twitter:card content=\"summary\"><meta
-        name=twitter:title content=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link
+        name=twitter:title content=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link
         rel=alternate type=application/rss+xml href=https://wsgggws.github.io/index.xml
-        title=\"Blogs (\u7801\u7801\u8981\u6D17\u624B)\"><link rel=canonical href=https://wsgggws.github.io/></head><body
+        title=\"Blogs (\u7801\u7801\u5187\u7A7A)\"><link rel=canonical href=https://wsgggws.github.io/></head><body
         class=\"text-black duration-200 ease-out dark:text-white\"><header class=\"mx-auto
         flex h-[4.5rem] max-w-[--w] px-8 lg:justify-center\"><div class=\"relative
         z-50 ltr:mr-auto rtl:ml-auto flex items-center\"><a class=\"-translate-y-[1px]
-        text-2xl font-medium\" href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u8981\u6D17\u624B)</a><div
+        text-2xl font-medium\" href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u5187\u7A7A)</a><div
         class=\"btn-dark text-[0] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer
         [background:url(./theme.svg)_left_center/cover_no-repeat] dark:invert dark:[background-position:right]\"
         role=button aria-label=Dark></div></div><div class=\"btn-menu relative z-50
@@ -1911,7 +1911,7 @@ interactions:
         class=\"mt-14 flex\"><a class=\"btn ml-auto\" href=/page/2/>Next Page \u2192</a></nav></main><footer
         class=\"mx-auto flex h-[4.5rem] max-w-[--w] items-center px-8 text-xs uppercase
         tracking-wider opacity-60\"><div class=mr-auto>&copy; 2025\n<a class=link
-        href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u8981\u6D17\u624B)</a></div><a
+        href=https://wsgggws.github.io/>Blogs (\u7801\u7801\u5187\u7A7A)</a></div><a
         class=\"link mx-6\" href=https://gohugo.io/ rel=noopener target=_blank>powered
         by hugo\uFE0F\uFE0F</a>\uFE0F\n<a class=link href=https://github.com/nanxiaobei/hugo-paper
         rel=noopener target=_blank>hugo-paper</a></footer></body></html>"
